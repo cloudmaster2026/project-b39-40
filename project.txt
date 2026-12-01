@@ -1,0 +1,53 @@
+                           Project
+
+ SDLC  
+
+Domain:
+Hospitility               
+Health Domain
+Edutech
+HRMS
+Agrotech
+Civil Architechture
+Socail site
+ecommerce
+
+
+
+Health Domain
+
+mederp
+ 
+ Scratch  -> Developement
+             React(fronted) and Java(Backend)  and mongodb(Database) and Maven(build tool) technology
+             Cloud -> AWS {iam, ec2, s3, ecr, eks}
+             Devops tools -> Github, Docker, jenkins, Terraform, k8s
+            Architechture of app: Microservice  {3 microservice}
+
+Team: 4developer{1FE, 2BE, 1Fullstack}, 1tester, 1 lead, 1 Devops engineer
+Project Duration : 6 month
+
+      
+
+Ingress  controller -> AWS loadBalancer Ingress controller
+
+
+mongodb Database   -> mongodb.com (Atlaas) -> free cluster-> create creds -> create databases
+
+DB-endpoint:
+
+mongodb+srv://admin:Admin123@my-cluster.keozcfj.mongodb.net/users-db
+mongodb+srv://admin:Admin123@my-cluster.keozcfj.mongodb.net/products-db
+mongodb+srv://admin:Admin123@my-cluster.keozcfj.mongodb.net/orders-db
+
+
+
+
+
+
+Backend: Dockerfile-> Docker image -> push -> image registry -> ECR ->
+         create command center intance -> create eks cluster -> alb ingress controller {docs/aws-lb-ingress.md} 
+         -> namespace {k8s/namespace.yaml} -> ConfigMap -> Secrets -> Deployment -> Service -> HPA 
+         -> apply ingress.yaml
+
+
